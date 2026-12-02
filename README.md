@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Shreya Kumari! 👋
 
-<!--
-**shreyakumari07/shreyakumari07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science & Engineering (Data Science) Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👩‍💻 About Me
+- Currently learning C++ and Data Structures & Algorithms.
+- Interested in Software Development and Problem Solving.
+- Exploring programming and building projects.
+- Improving my coding skills every day.
+
+### 🛠️ Technical Skills
+- **Languages:** C++, Python, SQL
+- **Web:** HTML, CSS
+- **Tools:** Git, GitHub, VS Code
+
+### 🌱 Currently Learning
+- Data Structures & Algorithms
+- C++ Programming
+- Problem Solving
+
+### 🎯 Goals
+- Strengthen my DSA fundamentals.
+- Build practical projects.
+- Prepare for software engineering placements.
+
+Thanks for visiting my profile! 😊
